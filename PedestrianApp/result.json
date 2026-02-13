@@ -1,0 +1,450 @@
+{
+  "start": "Châtelet, Paris",
+  "end": "Tour Eiffel, Paris",
+  "route_metric": "mean",
+  "best": {
+    "route_index": 1,
+    "route_score": 90.28571428571429,
+    "used_points": 7,
+    "route_points": [
+      [
+        48.8576753,
+        2.3470533
+      ],
+      [
+        48.858370099999995,
+        2.2944812999999997
+      ],
+      [
+        48.85841548098694,
+        2.3425460985842617
+      ],
+      [
+        48.85885948649584,
+        2.34014346305136
+      ],
+      [
+        48.86066002733342,
+        2.3309202780963503
+      ],
+      [
+        48.859632406594024,
+        2.329610079885639
+      ],
+      [
+        48.85900952928772,
+        2.3289120366169285
+      ],
+      [
+        48.86110423788145,
+        2.320994663419014
+      ],
+      [
+        48.86086115817847,
+        2.3201377259943694
+      ],
+      [
+        48.860012783440354,
+        2.2969875860053928
+      ],
+      [
+        48.859945259927294,
+        2.296747692431882
+      ],
+      [
+        48.85959458349807,
+        2.2961125160630287
+      ],
+      [
+        48.85841548098694,
+        2.3425460985842617
+      ],
+      [
+        48.85885948649584,
+        2.34014346305136
+      ],
+      [
+        48.86062389660862,
+        2.330296593235355
+      ],
+      [
+        48.862244305798995,
+        2.325353873330404
+      ],
+      [
+        48.862035824626865,
+        2.324901826649365
+      ],
+      [
+        48.861878919464836,
+        2.324784624873464
+      ],
+      [
+        48.861356401764944,
+        2.3244074359325966
+      ],
+      [
+        48.86118458031944,
+        2.324290904661821
+      ],
+      [
+        48.860012783440354,
+        2.2969875860053928
+      ],
+      [
+        48.859945259927294,
+        2.296747692431882
+      ],
+      [
+        48.85959458349807,
+        2.2961125160630287
+      ]
+    ],
+    "heat_points": [
+      {
+        "lat": 48.8576753,
+        "lng": 2.3470533,
+        "busyness_score": 88.125
+      },
+      {
+        "lat": 48.85885948649584,
+        "lng": 2.34014346305136,
+        "busyness_score": 90.5
+      },
+      {
+        "lat": 48.86110423788145,
+        "lng": 2.320994663419014,
+        "busyness_score": 89.75
+      },
+      {
+        "lat": 48.85959458349807,
+        "lng": 2.2961125160630287,
+        "busyness_score": 90.125
+      },
+      {
+        "lat": 48.862244305798995,
+        "lng": 2.325353873330404,
+        "busyness_score": 92.625
+      },
+      {
+        "lat": 48.86118458031944,
+        "lng": 2.324290904661821,
+        "busyness_score": 90.75
+      },
+      {
+        "lat": 48.85959458349807,
+        "lng": 2.2961125160630287,
+        "busyness_score": 90.125
+      }
+    ]
+  },
+  "pins": {
+    "crowded": [
+      {
+        "title": "Coffee Ya Oberkampf",
+        "category": "café",
+        "lat": 48.8649852,
+        "lng": 2.3683975999999998,
+        "busyness_score": 98.0,
+        "source": "estimate",
+        "place_id": "ChIJua3hFABt5kcRdXXxM2kc5fc"
+      },
+      {
+        "title": "Musée d'Orsay",
+        "category": "musée",
+        "lat": 48.859961399999996,
+        "lng": 2.3265614,
+        "busyness_score": 98.0,
+        "source": "estimate",
+        "place_id": "ChIJG5Qwtitu5kcR2CNEsYy9cdA"
+      },
+      {
+        "title": "Constant. Café",
+        "category": "café",
+        "lat": 48.8577941,
+        "lng": 2.3018289,
+        "busyness_score": 98.0,
+        "source": "estimate",
+        "place_id": "ChIJK5N69Hdv5kcRf_WdpQxGof4"
+      },
+      {
+        "title": "Musée Rodin",
+        "category": "musée",
+        "lat": 48.8553072,
+        "lng": 2.3158354,
+        "busyness_score": 97.0,
+        "source": "estimate",
+        "place_id": "ChIJQ9vMHipw5kcRWHC2ESjYaGQ"
+      },
+      {
+        "title": "Place du Trocadéro",
+        "category": "attraction touristique",
+        "lat": 48.8628748,
+        "lng": 2.2873248,
+        "busyness_score": 97.0,
+        "source": "estimate",
+        "place_id": "ChIJz35dQONv5kcRtSVtSJLDOsA"
+      },
+      {
+        "title": "Sunflower Café",
+        "category": "café",
+        "lat": 48.854177199999995,
+        "lng": 2.2966335,
+        "busyness_score": 97.0,
+        "source": "estimate",
+        "place_id": "ChIJ-9fK4h5w5kcRUXimukGhakE"
+      },
+      {
+        "title": "Canal Saint Martin",
+        "category": "attraction touristique",
+        "lat": 48.8689404,
+        "lng": 2.3671263,
+        "busyness_score": 96.0,
+        "source": "estimate",
+        "place_id": "ChIJ7w4a0O1v5kcRxo5TWhadRPQ"
+      },
+      {
+        "title": "Musée de l'Orangerie",
+        "category": "musée",
+        "lat": 48.8637884,
+        "lng": 2.3226724,
+        "busyness_score": 96.0,
+        "source": "estimate",
+        "place_id": "ChIJo6qq6i5u5kcRCpYBp4rQP9w"
+      },
+      {
+        "title": "Terres de Café",
+        "category": "café",
+        "lat": 48.859691,
+        "lng": 2.355546,
+        "busyness_score": 96.0,
+        "source": "estimate",
+        "place_id": "ChIJ9epvyRxu5kcRFQ4pCiQFui4"
+      },
+      {
+        "title": "Le Tout-Paris",
+        "category": "restaurant",
+        "lat": 48.8587493,
+        "lng": 2.3422529,
+        "busyness_score": 96.0,
+        "source": "estimate",
+        "place_id": "ChIJxYJUC2lv5kcRlhdpWba_aGU"
+      },
+      {
+        "title": "Jardin des Tuileries",
+        "category": "attraction touristique",
+        "lat": 48.863491599999996,
+        "lng": 2.3274942999999997,
+        "busyness_score": 96.0,
+        "source": "estimate",
+        "place_id": "ChIJAQAAMCxu5kcRx--_4QnbGcI"
+      },
+      {
+        "title": "Le Bon Marché Rive Gauche",
+        "category": "grand magasin",
+        "lat": 48.851203999999996,
+        "lng": 2.3244849999999997,
+        "busyness_score": 95.0,
+        "source": "estimate",
+        "place_id": "ChIJAYa7ntNx5kcRcmJxXPZ7m9k"
+      },
+      {
+        "title": "Samaritaine",
+        "category": "grand magasin",
+        "lat": 48.8594088,
+        "lng": 2.3424652999999998,
+        "busyness_score": 94.0,
+        "source": "estimate",
+        "place_id": "ChIJ7fyHuSFu5kcRbJXo82kbNjU"
+      },
+      {
+        "title": "Le Rempart Bastille",
+        "category": "restaurant",
+        "lat": 48.8534253,
+        "lng": 2.3666076,
+        "busyness_score": 94.0,
+        "source": "estimate",
+        "place_id": "ChIJDf4jgf9x5kcRB6AIVMypZS4"
+      },
+      {
+        "title": "Le comptoir de la traboule",
+        "category": "restaurant",
+        "lat": 48.8578967,
+        "lng": 2.3017798,
+        "busyness_score": 94.0,
+        "source": "estimate",
+        "place_id": "ChIJO3-StIJv5kcRshrNqBBV6wA"
+      },
+      {
+        "title": "Arc de Triomphe",
+        "category": "monument",
+        "lat": 48.8737917,
+        "lng": 2.2950274999999998,
+        "busyness_score": 94.0,
+        "source": "estimate",
+        "place_id": "ChIJjx37cOxv5kcRPWQuEW5ntdk"
+      },
+      {
+        "title": "Panthéon",
+        "category": "monument",
+        "lat": 48.846221799999995,
+        "lng": 2.3464138,
+        "busyness_score": 92.0,
+        "source": "estimate",
+        "place_id": "ChIJc8mX0udx5kcRWKcjTwDr5QA"
+      },
+      {
+        "title": "Statue de Winston Churchill",
+        "category": "monument",
+        "lat": 48.8653111,
+        "lng": 2.3140278,
+        "busyness_score": 92.0,
+        "source": "estimate",
+        "place_id": "ChIJoRcVTNBv5kcRq8xm-5YGqJA"
+      },
+      {
+        "title": "Place des Vosges",
+        "category": "attraction touristique",
+        "lat": 48.8556114,
+        "lng": 2.3655266,
+        "busyness_score": 92.0,
+        "source": "estimate",
+        "place_id": "ChIJUeiI4P9x5kcRqEwHl6V32GQ"
+      },
+      {
+        "title": "Westfield Forum des Halles",
+        "category": "centre commercial",
+        "lat": 48.862015799999995,
+        "lng": 2.3470948,
+        "busyness_score": 91.0,
+        "source": "estimate",
+        "place_id": "ChIJmw6mpBhu5kcRzLhZUymiyhY"
+      },
+      {
+        "title": "Muséum national d'Histoire naturelle",
+        "category": "musée",
+        "lat": 48.8417009,
+        "lng": 2.3560168999999997,
+        "busyness_score": 90.0,
+        "source": "estimate",
+        "place_id": "ChIJEURALfFx5kcR4cbxSSHWQ0c"
+      },
+      {
+        "title": "FIKA",
+        "category": "café",
+        "lat": 48.8582355,
+        "lng": 2.3622899,
+        "busyness_score": 90.0,
+        "source": "estimate",
+        "place_id": "ChIJwbq-PO9v5kcRZWnYOFMfjjA"
+      },
+      {
+        "title": "Market Paris Seine",
+        "category": "supermarché",
+        "lat": 48.85351,
+        "lng": 2.3371,
+        "busyness_score": 90.0,
+        "source": "estimate",
+        "place_id": "ChIJg5nRHtlx5kcRo24yikaH5R0"
+      },
+      {
+        "title": "Statue de Louis XIV",
+        "category": "monument",
+        "lat": 48.8657591,
+        "lng": 2.341196,
+        "busyness_score": 88.0,
+        "source": "estimate",
+        "place_id": "ChIJd6qENyNu5kcR3EMpmGoDmNU"
+      },
+      {
+        "title": "Galeries Lafayette Champs-Élysées",
+        "category": "centre commercial",
+        "lat": 48.8706988,
+        "lng": 2.3062649,
+        "busyness_score": 88.0,
+        "source": "estimate",
+        "place_id": "ChIJU0nn0uZv5kcRbncuncHdnXE"
+      },
+      {
+        "title": "Musée Grévin",
+        "category": "musée",
+        "lat": 48.871837799999994,
+        "lng": 2.3422204,
+        "busyness_score": 88.0,
+        "source": "estimate",
+        "place_id": "ChIJVUrgmz5u5kcRWPSN-T8a730"
+      },
+      {
+        "title": "Carrefour City",
+        "category": "supermarché",
+        "lat": 48.8548361,
+        "lng": 2.3058889,
+        "busyness_score": 88.0,
+        "source": "estimate",
+        "place_id": "ChIJKQkK2CZw5kcR-mZN8mnkQDo"
+      },
+      {
+        "title": "Place de la Bastille",
+        "category": "attraction touristique",
+        "lat": 48.8531827,
+        "lng": 2.3691443,
+        "busyness_score": 86.0,
+        "source": "estimate",
+        "place_id": "ChIJKZKprAFy5kcREOvlZ8mwHiM"
+      },
+      {
+        "title": "Centre Commercial Beaugrenelle",
+        "category": "centre commercial",
+        "lat": 48.848323799999996,
+        "lng": 2.2823613,
+        "busyness_score": 84.0,
+        "source": "estimate",
+        "place_id": "ChIJAbQV5AVw5kcR3as-MQ8GJCI"
+      },
+      {
+        "title": "Franprix",
+        "category": "supermarché",
+        "lat": 48.859862899999996,
+        "lng": 2.31071,
+        "busyness_score": 80.0,
+        "source": "estimate",
+        "place_id": "ChIJleKWIA5v5kcRTjrNXyThJj0"
+      },
+      {
+        "title": "Centre Commercial Saint Lazare",
+        "category": "centre commercial",
+        "lat": 48.875888499999995,
+        "lng": 2.3240292,
+        "busyness_score": 80.0,
+        "source": "estimate",
+        "place_id": "ChIJPUBtQTVu5kcRnPMYVq9Mthg"
+      },
+      {
+        "title": "Turtle de Seine",
+        "category": "attraction touristique",
+        "lat": 48.8522356,
+        "lng": 2.353461,
+        "busyness_score": 71.02059991327963,
+        "source": "estimate",
+        "place_id": "ChIJ7fOXPQBx5kcRdaLN-NOGOYo"
+      },
+      {
+        "title": "MONOPRIX",
+        "category": "supermarché",
+        "lat": 48.8571342,
+        "lng": 2.3277677999999997,
+        "busyness_score": 70.0,
+        "source": "estimate",
+        "place_id": "ChIJz5DmBypu5kcRrGMRgNCVuQ4"
+      }
+    ],
+    "calm": []
+  },
+  "candidates": [
+    {
+      "route_index": 1,
+      "route_score": 90.28571428571429,
+      "used_points": 7
+    }
+  ]
+}

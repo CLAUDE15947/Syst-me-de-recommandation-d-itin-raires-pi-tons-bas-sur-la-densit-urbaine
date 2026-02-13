@@ -1,0 +1,480 @@
+{
+  "b4a852c327d9db34dea1f8f965fe367df34113a76f014d7e6d5a50401d1d6094": {
+    "ts": 1770939028.1563933,
+    "value": {
+      "search_metadata": {
+        "id": "698e5f3873ae6029b48f8be7",
+        "status": "Success",
+        "json_endpoint": "https://serpapi.com/searches/l8T9t10qmewaK2clRjbzXQ/698e5f3873ae6029b48f8be7.json",
+        "created_at": "2026-02-12 23:16:08 UTC",
+        "processed_at": "2026-02-12 23:16:08 UTC",
+        "google_maps_directions_url": "https://www.google.com/maps/dir/Pl.+du+Ch%C3%A2telet%2C+Paris/Tour+Eiffel%2C+Av.+Gustave+Eiffel%2C+75007+Paris/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x47e66e1fb53cd901:0x2b4417804cc0c1d!2m2!1d2.3470533!2d48.8576753!1m5!1m1!1s0x47e66e2964e34e2d:0x8ddca9ee380ef7e0!2m2!1d2.2944812999999997!2d48.858370099999995!3e2?hl=fr&gl=fr",
+        "raw_html_file": "https://serpapi.com/searches/l8T9t10qmewaK2clRjbzXQ/698e5f3873ae6029b48f8be7.html",
+        "prettify_html_file": "https://serpapi.com/searches/l8T9t10qmewaK2clRjbzXQ/698e5f3873ae6029b48f8be7.prettify",
+        "total_time_taken": 1.4
+      },
+      "search_parameters": {
+        "engine": "google_maps_directions",
+        "hl": "fr",
+        "gl": "fr",
+        "start_addr": "Châtelet, Paris",
+        "end_addr": "Tour Eiffel, Paris",
+        "travel_mode": "2"
+      },
+      "places_info": [
+        {
+          "address": "Pl. du Châtelet, Paris",
+          "data_id": "0x47e66e1fb53cd901:0x2b4417804cc0c1d",
+          "gps_coordinates": {
+            "latitude": 48.8576753,
+            "longitude": 2.3470533
+          }
+        },
+        {
+          "address": "Tour Eiffel, Av. Gustave Eiffel, 75007 Paris",
+          "data_id": "0x47e66e2964e34e2d:0x8ddca9ee380ef7e0",
+          "gps_coordinates": {
+            "latitude": 48.858370099999995,
+            "longitude": 2.2944812999999997
+          }
+        }
+      ],
+      "directions": [
+        {
+          "travel_mode": "Walking",
+          "via": "Rue de l'Université",
+          "distance": 4192,
+          "duration": 3471,
+          "formatted_distance": "4,2 km",
+          "formatted_duration": "58 min",
+          "icon": "https://serpapi.com/assets/google_maps_directions/walking.svg",
+          "elevation_profile": {
+            "ascent": 83,
+            "descent": 5,
+            "max_altitude": 35,
+            "min_altitude": -45,
+            "formatted_ascent": "83 m",
+            "formatted_descent": "5 m",
+            "formatted_max_altitude": "35 m",
+            "formatted_min_altitude": "-45 m"
+          },
+          "trips": [
+            {
+              "travel_mode": "Walking",
+              "distance": 4192,
+              "duration": 3472,
+              "formatted_distance": "4,2 km",
+              "formatted_duration": "58 min",
+              "details": [
+                {
+                  "title": "Aller vers  Quai de la Mégisserie",
+                  "action": "straight",
+                  "distance": 32,
+                  "duration": 25,
+                  "formatted_distance": "32 m",
+                  "formatted_duration": "25 s",
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Quai de la Mégisserie",
+                  "action": "turn-right",
+                  "distance": 351,
+                  "duration": 287,
+                  "formatted_distance": "350 m",
+                  "formatted_duration": "5 min",
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Continuer sur  Quai du Louvre",
+                  "action": "straight",
+                  "distance": 195,
+                  "duration": 154,
+                  "formatted_distance": "200 m",
+                  "formatted_duration": "3 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2V3Z2NpxQe-CkzID_3Y3fg&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=124.395515&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85841548098694,
+                    "longitude": 2.3425460985842617
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Continuer sur  Quai François Mitterrand",
+                  "action": "straight",
+                  "distance": 697,
+                  "duration": 570,
+                  "formatted_distance": "700 m",
+                  "formatted_duration": "10 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UnbzBSdQklIFp76tv-bUvg&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=98.79705&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85885948649584,
+                    "longitude": 2.34014346305136
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre légèrement  à gauche  sur  Pont Royal",
+                  "action": "turn-slight-left",
+                  "distance": 177,
+                  "duration": 144,
+                  "formatted_distance": "180 m",
+                  "formatted_duration": "2 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7o_Z7By_34A8gls0KnbUbA&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=191.24806&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.86066002733342,
+                    "longitude": 2.3309202780963503
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_slight_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Continuer sur  Rue du Bac",
+                  "action": "straight",
+                  "distance": 88,
+                  "duration": 75,
+                  "formatted_distance": "88 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TVgxXQqTHbugF2w2OPaJfA&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=234.63922&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.859632406594024,
+                    "longitude": 2.329610079885639
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Rue de Lille",
+                  "action": "turn-right",
+                  "distance": 657,
+                  "duration": 529,
+                  "formatted_distance": "650 m",
+                  "formatted_duration": "9 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vrafUrpL3E95P3w7FLIVFw&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=208.59315&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85900952928772,
+                    "longitude": 2.3289120366169285
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre légèrement  à gauche  sur  Rue de Courty",
+                  "action": "turn-slight-left",
+                  "distance": 82,
+                  "duration": 75,
+                  "formatted_distance": "82 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0DhrxWkTRb3Bs-mbFbYulQ&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=63.472553&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.86110423788145,
+                    "longitude": 2.320994663419014
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_slight_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Rue de l ' Université / Pl. du Président Edouard Herriot",
+                  "action": "turn-right",
+                  "distance": 1736,
+                  "duration": 1457,
+                  "formatted_distance": "1,7 km",
+                  "formatted_duration": "24 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Q4-D-HaR-iQ8QAAEdujBBQ&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=109.68335&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.86086115817847,
+                    "longitude": 2.3201377259943694
+                  },
+                  "extensions": [
+                    "Continuer de suivre Rue de l'Université"
+                  ],
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Av. de la Bourdonnais",
+                  "action": "turn-right",
+                  "distance": 5,
+                  "duration": 4,
+                  "formatted_distance": "5 m",
+                  "formatted_duration": "4 s",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qCpRWu84dWtidr2ZP8Z5QQ&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=298.5581&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.860012783440354,
+                    "longitude": 2.2969875860053928
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à gauche  sur  Rue de l ' Université",
+                  "action": "turn-left",
+                  "distance": 68,
+                  "duration": 69,
+                  "formatted_distance": "68 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Qud5iJNn54du-Sr6AO1oXg&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=274.3947&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.859945259927294,
+                    "longitude": 2.296747692431882
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Tourner à  gauche",
+                  "action": "turn-left",
+                  "distance": 104,
+                  "duration": 83,
+                  "formatted_distance": "100 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dJ7SWrtoDm-CyZqwnc4Klw&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=340.52316&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85959458349807,
+                    "longitude": 2.2961125160630287
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "travel_mode": "Walking",
+          "via": "Port du Louvre et Rue de l'Université",
+          "distance": 4278,
+          "duration": 3541,
+          "formatted_distance": "4,3 km",
+          "formatted_duration": "59 min",
+          "icon": "https://serpapi.com/assets/google_maps_directions/walking.svg",
+          "elevation_profile": {
+            "ascent": 91,
+            "descent": 13,
+            "max_altitude": 35,
+            "min_altitude": -45,
+            "formatted_ascent": "91 m",
+            "formatted_descent": "13 m",
+            "formatted_max_altitude": "35 m",
+            "formatted_min_altitude": "-45 m"
+          },
+          "trips": [
+            {
+              "travel_mode": "Walking",
+              "distance": 4278,
+              "duration": 3542,
+              "formatted_distance": "4,3 km",
+              "formatted_duration": "59 min",
+              "details": [
+                {
+                  "title": "Aller vers  Quai de la Mégisserie",
+                  "action": "straight",
+                  "distance": 32,
+                  "duration": 25,
+                  "formatted_distance": "32 m",
+                  "formatted_duration": "25 s",
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Quai de la Mégisserie",
+                  "action": "turn-right",
+                  "distance": 351,
+                  "duration": 287,
+                  "formatted_distance": "350 m",
+                  "formatted_duration": "5 min",
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Continuer sur  Quai du Louvre",
+                  "action": "straight",
+                  "distance": 186,
+                  "duration": 146,
+                  "formatted_distance": "190 m",
+                  "formatted_duration": "2 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2V3Z2NpxQe-CkzID_3Y3fg&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=124.395515&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85841548098694,
+                    "longitude": 2.3425460985842617
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à gauche  sur  Port du Louvre",
+                  "action": "turn-left",
+                  "distance": 764,
+                  "duration": 607,
+                  "formatted_distance": "750 m",
+                  "formatted_duration": "10 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UnbzBSdQklIFp76tv-bUvg&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=99.16728&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85885948649584,
+                    "longitude": 2.34014346305136
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Continuer sur  Port des Tuileries",
+                  "action": "straight",
+                  "distance": 409,
+                  "duration": 322,
+                  "formatted_distance": "400 m",
+                  "formatted_duration": "5 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JmQTN_i4mEbX92P1LGFJ0Q&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=89.98432&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.86062389660862,
+                    "longitude": 2.330296593235355
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/straight_grey800_18dp.png"
+                },
+                {
+                  "title": "Tourner à  gauche  vers  Quai Valéry Giscard d ' Estaing",
+                  "action": "turn-left",
+                  "distance": 56,
+                  "duration": 69,
+                  "formatted_distance": "56 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=F4hs8u5PSyDXp6i-CxTeTw&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=295.66238&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.862244305798995,
+                    "longitude": 2.325353873330404
+                  },
+                  "extensions": [
+                    "Prendre les escaliers"
+                  ],
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Tourner à  gauche  vers  Quai Valéry Giscard d ' Estaing",
+                  "action": "turn-left",
+                  "distance": 4,
+                  "duration": 4,
+                  "formatted_distance": "4 m",
+                  "formatted_duration": "4 s",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wBsjpPA5XonIhVxH9q1kAQ&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=292.91245&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.862035824626865,
+                    "longitude": 2.324901826649365
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Tourner à  droite  vers  Quai Valéry Giscard d ' Estaing",
+                  "action": "turn-right",
+                  "distance": 94,
+                  "duration": 75,
+                  "formatted_distance": "94 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=17x-WxQ9mtG3WQCBXbrB6g&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=270.73383&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.861878919464836,
+                    "longitude": 2.324784624873464
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à gauche  sur  Quai Valéry Giscard d ' Estaing",
+                  "action": "turn-left",
+                  "distance": 6,
+                  "duration": 4,
+                  "formatted_distance": "6 m",
+                  "formatted_duration": "4 s",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VJXFhNm86FW9I7dvAGd0sA&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=156.07272&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.861356401764944,
+                    "longitude": 2.3244074359325966
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Traverser la route",
+                  "distance": 10,
+                  "duration": 17,
+                  "formatted_distance": "10 m",
+                  "formatted_duration": "17 s",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aVLJ0MANul8V5KGnuEMJcQ&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=17.18273&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.86118458031944,
+                    "longitude": 2.324290904661821
+                  }
+                },
+                {
+                  "title": "Prendre  à gauche  sur  Rue de Solferino",
+                  "action": "turn-left",
+                  "distance": 198,
+                  "duration": 161,
+                  "formatted_distance": "200 m",
+                  "formatted_duration": "3 min",
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Rue de l ' Université",
+                  "action": "turn-right",
+                  "distance": 1991,
+                  "duration": 1669,
+                  "formatted_distance": "2,0 km",
+                  "formatted_duration": "28 min",
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à droite  sur  Av. de la Bourdonnais",
+                  "action": "turn-right",
+                  "distance": 5,
+                  "duration": 4,
+                  "formatted_distance": "5 m",
+                  "formatted_duration": "4 s",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qCpRWu84dWtidr2ZP8Z5QQ&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=298.5581&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.860012783440354,
+                    "longitude": 2.2969875860053928
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Prendre  à gauche  sur  Rue de l ' Université",
+                  "action": "turn-left",
+                  "distance": 68,
+                  "duration": 69,
+                  "formatted_distance": "68 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Qud5iJNn54du-Sr6AO1oXg&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=274.3947&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.859945259927294,
+                    "longitude": 2.296747692431882
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                },
+                {
+                  "title": "Tourner à  gauche",
+                  "action": "turn-left",
+                  "distance": 104,
+                  "duration": 83,
+                  "formatted_distance": "100 m",
+                  "formatted_duration": "1 min",
+                  "geo_photo": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dJ7SWrtoDm-CyZqwnc4Klw&cb_client=unknown_client.gws.grass&w=203&h=100&yaw=340.52316&pitch=0&thumbfov=100",
+                  "gps_coordinates": {
+                    "latitude": 48.85959458349807,
+                    "longitude": 2.2961125160630287
+                  },
+                  "icon": "https://maps.gstatic.com/consumer/images/icons/2x/turn_left_grey800_18dp.png"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "durations": [
+        {
+          "travel_mode": "Driving",
+          "duration": 955,
+          "formatted_duration": "16 min"
+        },
+        {
+          "travel_mode": "Transit",
+          "duration": 1860,
+          "formatted_duration": "31 min"
+        },
+        {
+          "travel_mode": "Walking",
+          "duration": 3471,
+          "formatted_duration": "58 min"
+        },
+        {
+          "travel_mode": "Cycling",
+          "duration": 1013,
+          "formatted_duration": "17 min"
+        }
+      ]
+    }
+  }
+}
